@@ -1,0 +1,13 @@
+# Font Settings
+font_family      JetBrainsMono Nerd Font
+bold_font        auto
+italic_font      auto
+font_size        13.0
+
+# Window Styling
+window_padding_width 12
+background_opacity 0.95
+confirm_os_window_close 0
+
+# Enable Tab Bar
+tab_bar_style powerline

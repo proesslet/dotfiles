@@ -1,0 +1,9 @@
+# Ignore Neovim state and lazy runtime caches
+nvim/.repro/
+nvim/lazy-lock.json.bak
+.DS_Store
+
+# Ignore local environment files or backups
+*.swp
+*.tmp
+*.local
